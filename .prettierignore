@@ -1,0 +1,7 @@
+node_modules
+.turbo
+.next
+dist
+dist-electron
+coverage
+pnpm-lock.yaml

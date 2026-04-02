@@ -1,0 +1,9 @@
+packages:
+  - examples/*
+  - packages/*
+  - tooling/*
+allowBuilds:
+  electron: true
+onlyBuiltDependencies:
+  - electron
+  - esbuild
