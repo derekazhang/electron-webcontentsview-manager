@@ -13,7 +13,7 @@ import {
   type WCVNodeBounds,
   type WCVNodeStyle,
   type WCVNodeState,
-} from "@ewm/core";
+} from "ewm-core";
 import { wcvClientKey } from "./context";
 import type { WCVNodeDebugConfig, WCVNodeProps } from "./types";
 

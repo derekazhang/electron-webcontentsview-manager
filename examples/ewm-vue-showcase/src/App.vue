@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { WCVProvider } from "@ewm/vue";
+import { WCVProvider } from "ewm-vue";
 import { RouterLink, RouterView, useRoute } from "vue-router";
 import { navButtonBaseStyle, shellStyle } from "./lib/ui";
 

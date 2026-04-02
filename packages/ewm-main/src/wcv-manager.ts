@@ -7,8 +7,8 @@ import type {
   WCVNodeStyle,
   WCVStyleValue,
   WCVSnapshot,
-} from "@ewm/core";
-import { WCVError } from "@ewm/core";
+} from "ewm-core";
+import { WCVError } from "ewm-core";
 import type { BrowserWindow, WebContentsView } from "electron";
 import { WebContentsViewPool } from "./view-pool";
 import type { WCVManagerOptions } from "./types";

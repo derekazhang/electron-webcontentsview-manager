@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { HashRouter } from "react-router-dom";
-import { WCVProvider } from "@ewm/react";
+import { WCVProvider } from "ewm-react";
 import { App } from "./App.tsx";
 
 const rootNode = document.getElementById("root");

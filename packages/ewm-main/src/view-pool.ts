@@ -1,5 +1,5 @@
 import { WebContentsView } from "electron";
-import { WCVError } from "@ewm/core";
+import { WCVError } from "ewm-core";
 import type { ViewPoolOptions } from "./types";
 
 interface PooledEntry {

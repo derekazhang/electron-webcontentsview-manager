@@ -1,5 +1,5 @@
 {
-  "name": "@ewm/react",
+  "name": "ewm-react",
   "version": "0.1.1",
   "private": false,
   "publishConfig": {
@@ -24,7 +24,7 @@
     "lint": "eslint . --max-warnings 0"
   },
   "dependencies": {
-    "@ewm/core": "workspace:*",
+    "ewm-core": "workspace:*",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },

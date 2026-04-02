@@ -1,4 +1,4 @@
-# @ewm/react
+# ewm-react
 
 React adapter with declarative layout nodes mapped to main-process `WebContentsView` instances.
 
@@ -17,7 +17,7 @@ React adapter with declarative layout nodes mapped to main-process `WebContentsV
 ## Example
 
 ```tsx
-import { WCVProvider, WCVNode } from "@ewm/react";
+import { WCVProvider, WCVNode } from "ewm-react";
 
 export function App() {
   return (

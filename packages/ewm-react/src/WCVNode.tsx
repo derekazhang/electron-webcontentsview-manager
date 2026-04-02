@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactElement } from "react";
 import { createPortal } from "react-dom";
-import { type WCVNodeBounds, type WCVNodeStyle } from "@ewm/core";
+import { type WCVNodeBounds, type WCVNodeStyle } from "ewm-core";
 import { useWCVClient } from "./client-context";
 import type { WCVNodeDebugConfig, WCVNodeProps } from "./types";
 

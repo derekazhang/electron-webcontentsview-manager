@@ -20,7 +20,7 @@ import {
   type WCVSnapshot,
   type WCVStateChangedEvent,
   type WCVUpdateNodeRequest,
-} from "@ewm/core";
+} from "ewm-core";
 import { WCVManager } from "./wcv-manager";
 
 export interface RegisterWCVIpcOptions {

@@ -2,8 +2,8 @@
 
 This app demonstrates the Electron main/preload side integration of:
 
-- `@ewm/core`
-- `@ewm/main`
+- `ewm-core`
+- `ewm-main`
 
 Electron now loads the renderer from dedicated showcase apps:
 

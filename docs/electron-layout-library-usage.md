@@ -4,10 +4,10 @@
 
 This library helps you build IDE-like multi-pane desktop interfaces in Electron with a consistent API across:
 
-- Main process runtime (`@ewm/main`)
-- React renderer adapter (`@ewm/react`)
-- Vue 3 renderer adapter (`@ewm/vue`)
-- Shared protocol/types (`@ewm/core`)
+- Main process runtime (`ewm-main`)
+- React renderer adapter (`ewm-react`)
+- Vue 3 renderer adapter (`ewm-vue`)
+- Shared protocol/types (`ewm-core`)
 
 ## Installation
 
@@ -20,10 +20,10 @@ pnpm install --no-frozen-lockfile
 If you use the packages outside this monorepo, install the corresponding package(s):
 
 ```bash
-pnpm add @ewm/core @ewm/main
-pnpm add @ewm/react
+pnpm add ewm-core ewm-main
+pnpm add ewm-react
 # or
-pnpm add @ewm/vue
+pnpm add ewm-vue
 ```
 
 ## Quick Start
@@ -32,7 +32,7 @@ pnpm add @ewm/vue
 
 ```ts
 import { BrowserWindow, app } from "electron";
-import { WCVManager, registerWCVIpcHandlers } from "@ewm/main";
+import { WCVManager, registerWCVIpcHandlers } from "ewm-main";
 
 function createWindow() {
   const win = new BrowserWindow({
@@ -68,7 +68,7 @@ Expose a safe bridge to renderer using `contextBridge` and forward invoke/event 
 ### 3) React Example
 
 ```tsx
-import { WCVProvider, WCVNode } from "@ewm/react";
+import { WCVProvider, WCVNode } from "ewm-react";
 
 export function App() {
   return (
@@ -93,7 +93,7 @@ export function App() {
 ### 4) Vue 3 Example
 
 ```ts
-import { WCVProvider, WCVNode } from "@ewm/vue";
+import { WCVProvider, WCVNode } from "ewm-vue";
 ```
 
 Register components and pass props in template/render function similar to React API (`id`, `name`, `url`, `containerStyle`, `nodeStyle`, `debug`).

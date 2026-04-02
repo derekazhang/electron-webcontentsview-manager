@@ -1,7 +1,7 @@
 import { BrowserWindow, app } from "electron";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { WCVManager, registerWCVIpcHandlers } from "@ewm/main";
+import { WCVManager, registerWCVIpcHandlers } from "ewm-main";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);

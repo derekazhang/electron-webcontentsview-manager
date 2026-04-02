@@ -1,4 +1,4 @@
-# @ewm/core
+# ewm-core
 
 Shared protocol, types, error model, and validation utilities for Electron WebContentsView Manager.
 
@@ -14,7 +14,7 @@ Shared protocol, types, error model, and validation utilities for Electron WebCo
 ## Example
 
 ```ts
-import type { WCVNodeConfig } from "@ewm/core";
+import type { WCVNodeConfig } from "ewm-core";
 
 const node: WCVNodeConfig = {
   id: "editor",

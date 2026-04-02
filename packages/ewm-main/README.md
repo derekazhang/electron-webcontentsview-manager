@@ -1,4 +1,4 @@
-# @ewm/main
+# ewm-main
 
 Main-process runtime for layout node lifecycle and `WebContentsView` pooling.
 
@@ -14,7 +14,7 @@ Main-process runtime for layout node lifecycle and `WebContentsView` pooling.
 
 ```ts
 import { BrowserWindow } from "electron";
-import { WCVManager, registerWCVIpcHandlers } from "@ewm/main";
+import { WCVManager, registerWCVIpcHandlers } from "ewm-main";
 
 const win = new BrowserWindow({ /* ... */ });
 const manager = new WCVManager({ window: win });

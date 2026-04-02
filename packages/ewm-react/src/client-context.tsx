@@ -6,7 +6,7 @@ import {
   useMemo,
   type ReactElement,
 } from "react";
-import { createElectronWCVClient, type WCVBridgeApi } from "@ewm/core";
+import { createElectronWCVClient, type WCVBridgeApi } from "ewm-core";
 import type { WCVProviderProps } from "./types";
 
 const clientContext = createContext<WCVBridgeApi | null>(null);

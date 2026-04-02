@@ -5,7 +5,7 @@ import {
   type WCVBridgeApi,
   type WCVNodeConfig,
   type WCVNodeBounds,
-} from "@ewm/core";
+} from "ewm-core";
 import type { IpcRenderer, IpcRendererEvent } from "electron";
 
 type IpcRendererLike = Pick<IpcRenderer, "invoke" | "on" | "off">;

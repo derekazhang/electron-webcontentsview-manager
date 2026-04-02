@@ -1,5 +1,5 @@
 import type { CSSProperties } from "vue";
-import type { WCVNodeBounds, WCVNodeState } from "@ewm/core";
+import type { WCVNodeBounds, WCVNodeState } from "ewm-core";
 
 export interface WCVNodeDebugConfig {
   enabled?: boolean;

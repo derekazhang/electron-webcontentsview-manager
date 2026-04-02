@@ -5,12 +5,12 @@
   "type": "module",
   "main": "dist-electron/main.js",
   "scripts": {
-    "dev": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/react build && concurrently -k -n \"TS,ELECTRON\" -c \"yellow,magenta\" \"tsc -p tsconfig.electron.json -w\" \"wait-on tcp:8089 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8089 electron dist-electron/main.js\"",
-    "dev:with-demo": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/react build && concurrently -k -n \"TS,DEMO,ELECTRON\" -c \"yellow,cyan,magenta\" \"tsc -p tsconfig.electron.json -w\" \"pnpm --filter ewm-react-showcase dev\" \"wait-on tcp:8089 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8089 electron dist-electron/main.js\"",
-    "dev:with-vue-demo": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/vue build && concurrently -k -n \"TS,DEMO,ELECTRON\" -c \"yellow,cyan,magenta\" \"tsc -p tsconfig.electron.json -w\" \"pnpm --filter ewm-vue-showcase dev\" \"wait-on tcp:8090 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8090 DEMO_DIST_NAME=ewm-vue-showcase electron dist-electron/main.js\"",
-    "build": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/react build && pnpm --filter @ewm/vue build && pnpm --filter ewm-react-showcase build && pnpm --filter ewm-vue-showcase build && tsc -p tsconfig.electron.json",
-    "start": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/react build && pnpm --filter @ewm/vue build && pnpm --filter ewm-react-showcase build && pnpm --filter ewm-vue-showcase build && electron dist-electron/main.js",
-    "start:vue-demo": "pnpm --filter @ewm/core build && pnpm --filter @ewm/main build && pnpm --filter @ewm/vue build && pnpm --filter ewm-vue-showcase build && DEMO_DIST_NAME=ewm-vue-showcase electron dist-electron/main.js",
+    "dev": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-react build && concurrently -k -n \"TS,ELECTRON\" -c \"yellow,magenta\" \"tsc -p tsconfig.electron.json -w\" \"wait-on tcp:8089 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8089 electron dist-electron/main.js\"",
+    "dev:with-demo": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-react build && concurrently -k -n \"TS,DEMO,ELECTRON\" -c \"yellow,cyan,magenta\" \"tsc -p tsconfig.electron.json -w\" \"pnpm --filter ewm-react-showcase dev\" \"wait-on tcp:8089 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8089 electron dist-electron/main.js\"",
+    "dev:with-vue-demo": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-vue build && concurrently -k -n \"TS,DEMO,ELECTRON\" -c \"yellow,cyan,magenta\" \"tsc -p tsconfig.electron.json -w\" \"pnpm --filter ewm-vue-showcase dev\" \"wait-on tcp:8090 file:dist-electron/main.js && DEMO_DEV_SERVER_URL=http://localhost:8090 DEMO_DIST_NAME=ewm-vue-showcase electron dist-electron/main.js\"",
+    "build": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-react build && pnpm --filter ewm-vue build && pnpm --filter ewm-react-showcase build && pnpm --filter ewm-vue-showcase build && tsc -p tsconfig.electron.json",
+    "start": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-react build && pnpm --filter ewm-vue build && pnpm --filter ewm-react-showcase build && pnpm --filter ewm-vue-showcase build && electron dist-electron/main.js",
+    "start:vue-demo": "pnpm --filter ewm-core build && pnpm --filter ewm-main build && pnpm --filter ewm-vue build && pnpm --filter ewm-vue-showcase build && DEMO_DIST_NAME=ewm-vue-showcase electron dist-electron/main.js",
     "lint": "eslint --max-warnings 0 .",
     "check-types": "tsc -p tsconfig.json --noEmit"
   },
@@ -25,7 +25,7 @@
     "wait-on": "^8.0.5"
   },
   "dependencies": {
-    "@ewm/core": "workspace:*",
-    "@ewm/main": "workspace:*"
+    "ewm-core": "workspace:*",
+    "ewm-main": "workspace:*"
   }
 }

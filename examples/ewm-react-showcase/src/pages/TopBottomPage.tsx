@@ -1,5 +1,5 @@
 import type { ReactElement } from "react";
-import { WCVNode } from "@ewm/react";
+import { WCVNode } from "ewm-react";
 import { Group, Panel, Separator } from "react-resizable-panels";
 import { nodeStyle, stageStyle } from "../lib/ui";
 

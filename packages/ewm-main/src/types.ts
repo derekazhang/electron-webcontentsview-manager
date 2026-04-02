@@ -1,5 +1,5 @@
 import type { BrowserWindow } from "electron";
-import type { WCVNodeConfig } from "@ewm/core";
+import type { WCVNodeConfig } from "ewm-core";
 
 export interface ViewPoolOptions {
   maxSize?: number;

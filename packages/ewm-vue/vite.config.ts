@@ -10,7 +10,7 @@ export default defineConfig({
       fileName: () => "index.js",
     },
     rollupOptions: {
-      external: ["vue", "@ewm/core"],
+      external: ["vue", "ewm-core"],
     },
   },
 });

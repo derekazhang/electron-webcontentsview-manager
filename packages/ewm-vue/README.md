@@ -1,4 +1,4 @@
-# @ewm/vue
+# ewm-vue
 
 Vue 3 adapter for declarative Electron WebContentsView Manager nodes.
 
@@ -19,7 +19,7 @@ Vue 3 adapter for declarative Electron WebContentsView Manager nodes.
 ## Example
 
 ```ts
-import { WCVProvider, WCVNode } from "@ewm/vue";
+import { WCVProvider, WCVNode } from "ewm-vue";
 
 // register in app or local component
 export default {

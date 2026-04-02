@@ -1,5 +1,5 @@
 {
-  "name": "@ewm/main",
+  "name": "ewm-main",
   "version": "0.1.1",
   "private": false,
   "publishConfig": {
@@ -30,7 +30,7 @@
     "lint": "eslint . --max-warnings 0"
   },
   "dependencies": {
-    "@ewm/core": "workspace:*"
+    "ewm-core": "workspace:*"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",

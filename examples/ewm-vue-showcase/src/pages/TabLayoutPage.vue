@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { WCVNode } from "@ewm/vue";
+import { WCVNode } from "ewm-vue";
 import SplitPane from "../components/SplitPane.vue";
 import { nodeStyle, stageStyle } from "../lib/ui";
 

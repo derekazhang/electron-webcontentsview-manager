@@ -1,5 +1,5 @@
 {
-  "name": "@ewm/vue",
+  "name": "ewm-vue",
   "version": "0.1.1",
   "private": false,
   "publishConfig": {
@@ -24,7 +24,7 @@
     "lint": "eslint . --max-warnings 0"
   },
   "dependencies": {
-    "@ewm/core": "workspace:*",
+    "ewm-core": "workspace:*",
     "vue": "^3.5.31"
   },
   "devDependencies": {

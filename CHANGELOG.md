@@ -7,10 +7,10 @@ All notable changes to this project are documented in this file.
 ### Added
 
 - Production-oriented Electron WebContentsView Manager packages:
-  - `@ewm/core`
-  - `@ewm/main`
-  - `@ewm/react`
-  - `@ewm/vue`
+  - `ewm-core`
+  - `ewm-main`
+  - `ewm-react`
+  - `ewm-vue`
 - React multi-layout demo app with routed layout examples.
 - Debug button support on layout nodes with per-node DevTools opening.
 - Style injection pipeline from renderer `nodeStyle` to target `WebContentsView` page.

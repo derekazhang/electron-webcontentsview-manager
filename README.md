@@ -2,19 +2,19 @@
 
 Production-oriented Electron WebContentsView Manager library with:
 
-- Main-process adapter (`@ewm/main`)
-- React adapter (`@ewm/react`)
-- Vue 3 adapter (`@ewm/vue`)
-- Shared protocol/types (`@ewm/core`)
+- Main-process adapter (`ewm-main`)
+- React adapter (`ewm-react`)
+- Vue 3 adapter (`ewm-vue`)
+- Shared protocol/types (`ewm-core`)
 
 This repository is managed with Turborepo + pnpm workspaces.
 
 ## Packages
 
-- `@ewm/core`: IPC channels, protocol types, validators, shared errors
-- `@ewm/main`: `WCVManager`, `WebContentsView` pool, IPC handlers
-- `@ewm/react`: declarative `WCVProvider` / `WCVNode` components
-- `@ewm/vue`: Vue 3 `WCVProvider` / `WCVNode`
+- `ewm-core`: IPC channels, protocol types, validators, shared errors
+- `ewm-main`: `WCVManager`, `WebContentsView` pool, IPC handlers
+- `ewm-react`: declarative `WCVProvider` / `WCVNode` components
+- `ewm-vue`: Vue 3 `WCVProvider` / `WCVNode`
 
 ## Examples
 

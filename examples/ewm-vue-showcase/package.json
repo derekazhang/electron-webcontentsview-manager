@@ -10,7 +10,7 @@
     "check-types": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@ewm/vue": "workspace:*",
+    "ewm-vue": "workspace:*",
     "vue": "^3.5.31",
     "vue-router": "^4.6.3"
   },

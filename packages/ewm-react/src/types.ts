@@ -2,7 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import type {
   WCVNodeBounds,
   WCVNodeState,
-} from "@ewm/core";
+} from "ewm-core";
 
 export interface WCVProviderProps {
   children: ReactNode;

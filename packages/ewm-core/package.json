@@ -1,5 +1,5 @@
 {
-  "name": "@ewm/core",
+  "name": "ewm-core",
   "version": "0.1.1",
   "private": false,
   "publishConfig": {

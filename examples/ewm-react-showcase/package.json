@@ -10,7 +10,7 @@
     "check-types": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@ewm/react": "workspace:*",
+    "ewm-react": "workspace:*",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-resizable-panels": "^4.8.0",
